@@ -191,5 +191,9 @@ Creates project structure and configs.
 
 crawl → sanitize → generate components → build project → run frontend
 
+### 🎥 Demo Video
+
+<video src="media/output.mp4" controls width="600"></video>
+
 
 # END OF FINAL SUBMISSION
